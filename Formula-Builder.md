@@ -1,6 +1,6 @@
-# Formula Builder
+# Formel-Builder
 
-Der **Formula Builder** ist ein komfortabler Editor im Admin-UI des Adapters **data-solectrus**, mit dem du Formeln schneller und fehlerärmer zusammenbauen kannst.
+Der **Formel-Builder** ist ein komfortabler Editor im Admin-UI des Adapters **data-solectrus**, mit dem du Formeln schneller und fehlerärmer zusammenbauen kannst.
 
 Er ist besonders hilfreich, wenn du viele Inputs hast (z. B. mehrere PV-Quellen) oder häufig Operatoren/Funktionen nutzt.
 
@@ -10,8 +10,8 @@ Er ist besonders hilfreich, wenn du viele Inputs hast (z. B. mehrere PV-Quellen)
 
 1. Öffne die Adapter-Instanz im ioBroker Admin.
 2. Wechsle zum Bereich **Items**.
-3. Wähle ein Item im Modus **Formula**.
-4. Klicke bei **Formula expression** auf **Builder…**.
+3. Wähle ein Item im Modus **Formel**.
+4. Klicke bei **Formel-Ausdruck** auf **Builder…**.
 
 Es öffnet sich ein Popup (links Palette, rechts Editor).
 
@@ -57,14 +57,14 @@ Diese Funktionen werden beim normalen Adapter-Lauf ausgewertet.
 
 ## Editor & Ergebnis-Vorschau (rechts)
 
-Rechts ist der **Formula expression** Editor.
+Rechts ist der **Formel-Ausdruck** Editor.
 
-Oben rechts wird ein **Result** als Pill angezeigt.
+Oben rechts wird ein **Ergebnis** als Pill angezeigt.
 
 - Die Vorschau wird **lokal im Browser** berechnet (schnell, ohne Adapter-Message).
 - Sie verwendet die **aktuellen Live-Werte** der Inputs.
 - Sie wird automatisch aktualisiert, solange das Popup offen ist.
-- Mit **Refresh** kannst du die Vorschau zusätzlich manuell neu berechnen.
+- Mit **Aktualisieren** kannst du die Vorschau zusätzlich manuell neu berechnen.
 
 ### Einschränkungen der Vorschau
 
@@ -76,8 +76,8 @@ Wenn deine Formel solche Funktionen enthält, zeigt die Vorschau entsprechend ei
 
 ## Änderungen übernehmen
 
-- **Apply**: übernimmt den Inhalt des Editors in das Item.
-- **Cancel** / **Close**: schließt das Popup ohne zu speichern.
+- **Anwenden**: übernimmt den Inhalt des Editors in das Item.
+- **Abbrechen** / **Schließen**: schließt das Popup ohne zu speichern.
 
 Wichtig: Der Builder arbeitet im Popup zunächst mit „Draft“-Werten. Erst mit **Apply** wird die Item-Formel gespeichert.
 
