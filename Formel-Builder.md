@@ -10,8 +10,8 @@ Er ist besonders hilfreich, wenn du viele Inputs hast (z. B. mehrere PV-Quellen)
 
 1. Öffne die Adapter-Instanz im ioBroker Admin.
 2. Wechsle zum Bereich **Items**.
-3. Wähle ein Item im Modus **Formel**.
-4. Klicke bei **Formel-Ausdruck** auf **Builder…**.
+3. Wähle ein Item im Modus **Formula**.
+4. Klicke bei **Formula expression** auf **Builder…**.
 
 Es öffnet sich ein Popup (links Palette, rechts Editor).
 
@@ -57,14 +57,14 @@ Diese Funktionen werden beim normalen Adapter-Lauf ausgewertet.
 
 ## Editor & Ergebnis-Vorschau (rechts)
 
-Rechts ist der **Formel-Ausdruck** Editor.
+Rechts ist der **Formula expression** Editor.
 
-Oben rechts wird ein **Ergebnis** als Pill angezeigt.
+Oben rechts wird ein **Result** als Pill angezeigt.
 
 - Die Vorschau wird **lokal im Browser** berechnet (schnell, ohne Adapter-Message).
 - Sie verwendet die **aktuellen Live-Werte** der Inputs.
 - Sie wird automatisch aktualisiert, solange das Popup offen ist.
-- Mit **Aktualisieren** kannst du die Vorschau zusätzlich manuell neu berechnen.
+- Mit **Refresh** kannst du die Vorschau zusätzlich manuell neu berechnen.
 
 ### Einschränkungen der Vorschau
 
@@ -76,8 +76,8 @@ Wenn deine Formel solche Funktionen enthält, zeigt die Vorschau entsprechend ei
 
 ## Änderungen übernehmen
 
-- **Anwenden**: übernimmt den Inhalt des Editors in das Item.
-- **Abbrechen** / **Schließen**: schließt das Popup ohne zu speichern.
+- **Apply**: übernimmt den Inhalt des Editors in das Item.
+- **Cancel** / **Close**: schließt das Popup ohne zu speichern.
 
 Wichtig: Der Builder arbeitet im Popup zunächst mit „Draft“-Werten. Erst mit **Apply** wird die Item-Formel gespeichert.
 
@@ -95,4 +95,3 @@ Der Builder ist Teil der `customComponents.js`, die im Browser gecacht werden ka
 
 - Prüfe, ob die Inputs wirklich Werte liefern (links bei Live values).
 - Prüfe, ob deine Variablen-Keys gültige Namen sind (z. B. keine Sonderzeichen; diese werden für die Vorschau normalisiert).
-
